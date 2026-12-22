@@ -1,0 +1,8 @@
+{
+  "name": "ad-skills",
+  "owner": { "name": "GaaS", "url": "https://trygaas.com" },
+  "metadata": { "description": "Free ad skills where a tested script does the math", "version": "1.0.0" },
+  "plugins": [
+    { "name": "ad-skills", "description": "15 free skills for anyone paying for ads: wasted spend, tired ads, A/B tests, break-even, budget pacing, ad rules, an ad roast and more", "source": "./" }
+  ]
+}

@@ -1,0 +1,10 @@
+Ad links export
+December 2026
+Ad name,Final URL,Clicks
+Boots 1,https://example.com/boots?utm_source=google&utm_medium=cpc&utm_campaign=winter_sale,120
+Boots 2,https://example.com/boots?utm_source=google&utm_medium=cpc&utm_campaign=winter_sale&utm_content=video,88
+Boots 3,https://example.com/boots?utm_source=Facebook&utm_medium=paid_social&utm_campaign=Winter-Sale,54
+Hats 1,https://example.com/hats?color=Red?utm_source=google&utm_medium=cpc&utm_campaign=winter_sale,31
+Hats 2,https://example.com/hats?utm_sorce=google&utm_medium=cpc&utm_campaign=winter sale,27
+Socks 1,https://example.com/socks?utm_source=newsletter&utm_campaign=winter_sale,12
+Total,,332

@@ -1,0 +1,9 @@
+Negative keyword report
+All time
+Negative keyword,Campaign,Ad group,Match type
+trail,Shoes, --,Broad match
+free shipping,Shoes, --,Phrase match
+kids shoes,Shoes, --,Exact match
+repair,Shoes, --,Broad match
+shoe,Shoes, --,Broad match
+road running,Socks, --,Phrase match

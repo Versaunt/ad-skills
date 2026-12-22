@@ -1,0 +1,10 @@
+{
+  "name": "ad-skills",
+  "description": "15 free skills for anyone paying for ads. A tested script does the math, the AI explains it. Works from a plain export of Google, Meta, TikTok or Amazon ads, with nothing to connect.",
+  "version": "1.0.0",
+  "author": { "name": "GaaS", "url": "https://trygaas.com" },
+  "homepage": "https://github.com/Versaunt/ad-skills",
+  "repository": "https://github.com/Versaunt/ad-skills",
+  "license": "MIT",
+  "skills": "./skills"
+}
